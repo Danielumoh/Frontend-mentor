@@ -1,0 +1,62 @@
+main{
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  min-height: 100vh;
+   background-color:rgb(14, 14, 14);
+   padding: 50px 50px;
+}
+
+.Card{
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Horizontal centering */
+  justify-content: center; /* Vertical centering (if needed) */
+  /* gap: 1rem; Adds space between items */
+  width: 20rem;
+  height: auto;
+  padding: 20px;
+  background-color: hsl(0, 2%, 12%);
+  border-radius: 20px;
+  border: 1px solid hsl(0, 9%, 19%);
+  margin: 30px;
+  color: aliceblue;
+  
+}
+
+.profile{
+  border-radius: 50%;
+  height: 20%;
+  width: 30%;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+}
+
+.name{
+  font-size: 28px;
+  font-weight: 500;
+  color: white;
+  margin: 0;
+  padding-top: 20px;
+}
+
+.location{
+  color: rgb(121, 231, 57);
+  font-weight: 600;
+  margin:0;
+}
+
+.label{
+  font-size: 16px;
+  background-color: hsl(0, 3%, 21%);
+  border-radius: 10px;
+  border: 1px solid hsl(0, 9%, 19%);
+  width: 300px;
+  padding: 10px 10px ;
+  text-align: center;
+  margin: 5px;
+  font-weight: 500;
+}
